@@ -1109,3 +1109,16 @@ body {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+/* 統一所有同學個人頁摘要區塊的寬度與高度（以最長內容為準） */
+.main-content .member-bio-excerpt {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 198px;
+}
+
+@media (max-width: 767px) {
+    .main-content .member-bio-excerpt {
+        min-height: 0;
+    }
+}
