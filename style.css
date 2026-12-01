@@ -1114,7 +1114,7 @@ body {
 .main-content .member-bio-excerpt {
     width: 100%;
     box-sizing: border-box;
-    min-height: 198px;
+    min-height: 228px;
 }
 
 @media (max-width: 767px) {
