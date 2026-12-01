@@ -104,6 +104,9 @@
       margin: 6px 0 18px 0;
     }
     .member-bio-excerpt {
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 198px;
       background: #f8f9fa;
       border-left: 4px solid #34495e;
       padding: 16px 18px;
@@ -178,6 +181,9 @@
       background: #dee2e6;
     }
     @media (max-width: 767px) {
+      .member-bio-excerpt {
+        min-height: 0;
+      }
       .member-pdf-viewer iframe {
         height: 520px;
       }
