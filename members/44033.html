@@ -116,6 +116,18 @@
       color: #333;
       font-size: 1em;
     }
+    .member-bio-excerpt p {
+      display: flex;
+      align-items: baseline;
+    }
+    .member-bio-excerpt p strong {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .member-bio-excerpt p span {
+      flex: 1;
+      min-width: 0;
+    }
     .member-actions {
       display: flex;
       flex-wrap: wrap;
@@ -229,10 +241,10 @@
       <p class="member-subtitle">陸軍軍官學校四十四期裝甲兵畢業五十周年紀念冊・全篇共 2 頁</p>
 
       <div class="member-bio-excerpt">
-        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong>陸官正期班、三軍大學陸軍指參學院、三軍大學戰爭學院</p>
-        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong>裝甲兵51旅</p>
-        <p style="margin-bottom: 6px;"><strong>退伍：</strong>2016年國防部參謀本部參謀總長</p>
-        <p><strong>其他：</strong>1999年裝甲兵73旅旅長升少將，2006年陸軍裝甲兵訓練指揮部指揮官兼裝甲兵學校校長升中將，2011年國防部參謀本部副參謀總長升上將，曾任陸軍司令部司令、國防部參謀本部參謀總長、國防部長、國家安全會議祕書長，2024年任國軍退除役官兵輔導委員會主任委員</p>
+        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong><span>陸官正期班、三軍大學陸軍指參學院、三軍大學戰爭學院</span></p>
+        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong><span>裝甲兵51旅</span></p>
+        <p style="margin-bottom: 6px;"><strong>退伍：</strong><span>2016年國防部參謀本部參謀總長</span></p>
+        <p><strong>其他：</strong><span>1999年裝甲兵73旅旅長升少將，2006年陸軍裝甲兵訓練指揮部指揮官兼裝甲兵學校校長升中將，2011年國防部參謀本部副參謀總長升上將，曾任陸軍司令部司令、國防部參謀本部參謀總長、國防部長、國家安全會議祕書長，2024年任國軍退除役官兵輔導委員會主任委員</span></p>
       </div>
 
       <div class="member-actions">

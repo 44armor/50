@@ -116,6 +116,18 @@
       color: #333;
       font-size: 1em;
     }
+    .member-bio-excerpt p {
+      display: flex;
+      align-items: baseline;
+    }
+    .member-bio-excerpt p strong {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .member-bio-excerpt p span {
+      flex: 1;
+      min-width: 0;
+    }
     .member-actions {
       display: flex;
       flex-wrap: wrap;
@@ -229,10 +241,10 @@
       <p class="member-subtitle">陸軍軍官學校四十四期裝甲兵畢業五十周年紀念冊・全篇共 4 頁</p>
 
       <div class="member-bio-excerpt">
-        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong>陸官預備班、陸官正期班、政治大學企業管理研究所碩士及博士</p>
-        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong>步兵284師裝甲騎兵連</p>
-        <p style="margin-bottom: 6px;"><strong>退伍：</strong>1995年國防管理學院副教授</p>
-        <p><strong>其他：</strong></p>
+        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong><span>陸官預備班、陸官正期班、政治大學企業管理研究所碩士及博士</span></p>
+        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong><span>步兵284師裝甲騎兵連</span></p>
+        <p style="margin-bottom: 6px;"><strong>退伍：</strong><span>1995年國防管理學院副教授</span></p>
+        <p><strong>其他：</strong><span></span></p>
       </div>
 
       <div class="member-actions">

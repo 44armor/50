@@ -116,6 +116,18 @@
       color: #333;
       font-size: 1em;
     }
+    .member-bio-excerpt p {
+      display: flex;
+      align-items: baseline;
+    }
+    .member-bio-excerpt p strong {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .member-bio-excerpt p span {
+      flex: 1;
+      min-width: 0;
+    }
     .member-actions {
       display: flex;
       flex-wrap: wrap;
@@ -229,10 +241,10 @@
       <p class="member-subtitle">陸軍軍官學校四十四期裝甲兵畢業五十周年紀念冊・全篇共 4 頁</p>
 
       <div class="member-bio-excerpt">
-        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong>陸官預備班、陸官正期班、三軍大學陸軍指參學院</p>
-        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong>裝甲兵73旅</p>
-        <p style="margin-bottom: 6px;"><strong>退伍：</strong>1995年裝甲兵學校研發室主任</p>
-        <p><strong>其他：</strong>曾任戰車701群指揮官</p>
+        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong><span>陸官預備班、陸官正期班、三軍大學陸軍指參學院</span></p>
+        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong><span>裝甲兵73旅</span></p>
+        <p style="margin-bottom: 6px;"><strong>退伍：</strong><span>1995年裝甲兵學校研發室主任</span></p>
+        <p><strong>其他：</strong><span>曾任戰車701群指揮官</span></p>
       </div>
 
       <div class="member-actions">

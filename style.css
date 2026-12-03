@@ -1117,6 +1117,21 @@ body {
     min-height: 228px;
 }
 
+.main-content .member-bio-excerpt p {
+    display: flex;
+    align-items: baseline;
+}
+
+.main-content .member-bio-excerpt p strong {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.main-content .member-bio-excerpt p span {
+    flex: 1;
+    min-width: 0;
+}
+
 @media (max-width: 767px) {
     .main-content .member-bio-excerpt {
         min-height: 0;

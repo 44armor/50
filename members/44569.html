@@ -116,6 +116,18 @@
       color: #333;
       font-size: 1em;
     }
+    .member-bio-excerpt p {
+      display: flex;
+      align-items: baseline;
+    }
+    .member-bio-excerpt p strong {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .member-bio-excerpt p span {
+      flex: 1;
+      min-width: 0;
+    }
     .member-actions {
       display: flex;
       flex-wrap: wrap;
@@ -229,10 +241,10 @@
       <p class="member-subtitle">陸軍軍官學校四十四期裝甲兵畢業五十周年紀念冊・全篇共 4 頁</p>
 
       <div class="member-bio-excerpt">
-        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong>陸官正期班、三軍大學陸軍指參學院、三軍大學戰爭學院、國防大學戰略研究所碩士</p>
-        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong>步兵109師戰車772營</p>
-        <p style="margin-bottom: 6px;"><strong>退伍：</strong>2005年屏東科技大學軍訓室主任</p>
-        <p><strong>其他：</strong>1975年轉陸軍航空隊，2001年空中騎兵旅旅長升少將、2005年轉軍訓教官、2008年退伍，轉內政部空勤總隊</p>
+        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong><span>陸官正期班、三軍大學陸軍指參學院、三軍大學戰爭學院、國防大學戰略研究所碩士</span></p>
+        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong><span>步兵109師戰車772營</span></p>
+        <p style="margin-bottom: 6px;"><strong>退伍：</strong><span>2005年屏東科技大學軍訓室主任</span></p>
+        <p><strong>其他：</strong><span>1975年轉陸軍航空隊，2001年空中騎兵旅旅長升少將、2005年轉軍訓教官、2008年退伍，轉內政部空勤總隊</span></p>
       </div>
 
       <div class="member-actions">

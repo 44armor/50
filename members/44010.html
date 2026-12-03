@@ -116,6 +116,18 @@
       color: #333;
       font-size: 1em;
     }
+    .member-bio-excerpt p {
+      display: flex;
+      align-items: baseline;
+    }
+    .member-bio-excerpt p strong {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .member-bio-excerpt p span {
+      flex: 1;
+      min-width: 0;
+    }
     .member-actions {
       display: flex;
       flex-wrap: wrap;
@@ -229,10 +241,10 @@
       <p class="member-subtitle">陸軍軍官學校四十四期裝甲兵畢業五十周年紀念冊・全篇共 2 頁</p>
 
       <div class="member-bio-excerpt">
-        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong>陸軍第一士校、陸官正期班、美國土木工程碩士</p>
-        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong>裝甲兵64旅</p>
-        <p style="margin-bottom: 6px;"><strong>退伍：</strong>1989年裝甲兵學校參謀官</p>
-        <p><strong>其他：</strong>赴美定居</p>
+        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong><span>陸軍第一士校、陸官正期班、美國土木工程碩士</span></p>
+        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong><span>裝甲兵64旅</span></p>
+        <p style="margin-bottom: 6px;"><strong>退伍：</strong><span>1989年裝甲兵學校參謀官</span></p>
+        <p><strong>其他：</strong><span>赴美定居</span></p>
       </div>
 
       <div class="member-actions">

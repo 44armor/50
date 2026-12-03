@@ -116,6 +116,18 @@
       color: #333;
       font-size: 1em;
     }
+    .member-bio-excerpt p {
+      display: flex;
+      align-items: baseline;
+    }
+    .member-bio-excerpt p strong {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+    .member-bio-excerpt p span {
+      flex: 1;
+      min-width: 0;
+    }
     .member-actions {
       display: flex;
       flex-wrap: wrap;
@@ -229,10 +241,10 @@
       <p class="member-subtitle">陸軍軍官學校四十四期裝甲兵畢業五十周年紀念冊・全篇共 6 頁</p>
 
       <div class="member-bio-excerpt">
-        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong>陸軍第一士校、陸官正期班、政戰學校政治作戰研究所碩士</p>
-        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong>步兵168師778戰車營</p>
-        <p style="margin-bottom: 6px;"><strong>退伍：</strong>1990年裝甲兵學校學生大隊長</p>
-        <p><strong>其他：</strong>2016年因病去世</p>
+        <p style="margin-bottom: 6px;"><strong>主要學歷：</strong><span>陸軍第一士校、陸官正期班、政戰學校政治作戰研究所碩士</span></p>
+        <p style="margin-bottom: 6px;"><strong>畢業派職：</strong><span>步兵168師778戰車營</span></p>
+        <p style="margin-bottom: 6px;"><strong>退伍：</strong><span>1990年裝甲兵學校學生大隊長</span></p>
+        <p><strong>其他：</strong><span>2016年因病去世</span></p>
       </div>
 
       <div class="member-actions">
